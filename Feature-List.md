@@ -20,23 +20,26 @@
 ## 5. Search (Read)
 - Users can search for stocks to view their details.
 
-## 6. Friends (Create, Read, Destroy) (BONUS)
+## 6. News Feed (Read)
+- Users can see news stories about stock-related information on a stock's detail page and overall market news on the portfolio page.
+
+## 7. Friends (Create, Read, Destroy) (BONUS)
 - Users can see their friends.
 - Users can add friends by sending friend requests to other users.
 - Users can remove friends by deleting them.
 
-## 7. Activities Feed (Read) (BONUS)
+## 8. Activities Feed (Read) (BONUS)
 - Users can see the activities of their friends (or see global activity (add'l bonus feature))
 
-## 8. Reactions (Create, Read, Destroy) (BONUS)
+## 9. Reactions (Create, Read, Destroy) (BONUS)
 - Users can see reactions on their activities
 - Users can react to their friends activities
 - Users can remove their reaction
 
-## 9. Comments (Create, Read, Update, Destroy) (BONUS)
+## 10. Comments (Create, Read, Update, Destroy) (BONUS)
 - Users can see comments on their own or their friends' activities
 - Users can make comments on their friends activities
 - Users can update their comments
 - Users can delete their comments
 
-## 10-12. Forums (Questions, Answers, Upvotes) (TBD)
+## 11-13. Forums (Questions, Answers, Upvotes) (TBD)
