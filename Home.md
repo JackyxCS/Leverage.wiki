@@ -6,8 +6,6 @@ Welcome to the Leverage wiki!
 
 [Database Schema](./database-schema)
 
-[Redux State](./redux-state)
-
 [Frontend Routes](./frontend-routes)
 
 [API Routes](./api-routes)
