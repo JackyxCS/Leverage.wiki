@@ -4,7 +4,7 @@
 - Users can sign up, log in, and log out of the application.
 - Users can explore features of the web app as a demo user.
 
-## 2. Dashboard + Portfolio (Create, Read, Delete)
+## 2. Dashboard + Portfolio (Create, Read, Update, Delete)
 - Users can view their dashboard which will display their holdings and value of those holdings in a chart.
 - Users can add to their portfolio by buying stock.
 - Users can remove position from their portfolio by selling stock.
