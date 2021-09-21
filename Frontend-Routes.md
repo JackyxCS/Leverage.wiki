@@ -17,6 +17,8 @@
 - page will also display the stock's recent news feed
 ## /friends (bonus)
 - page that shows friend requests, current friends, friends search, and people you may know (bonus)
+## /users/:userId (bonus)
+- page that shows basic information about a user and allows you to send a friend request
 ## /activity (bonus)
 - page that shows recent friend activity
 ## /activity/:activityId
