@@ -10,3 +10,5 @@ Welcome to the Leverage wiki!
 
 [API Routes](./api-routes)
 
+[Wireframes](./wireframes)
+
