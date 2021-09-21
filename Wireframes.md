@@ -1,1 +1,1 @@
-![](https://github.com/JackyxCS/Leverage/blob/main/design/LeverageAppWireframes.pdf)
+https://docs.google.com/presentation/d/1qvN8ts5RRK1YMNTGvBqI7Z5x_Afiqs-_Ne4z8F26Uc4/edit?usp=sharing
