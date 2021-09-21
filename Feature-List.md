@@ -12,7 +12,7 @@
 ## 3. Stock Detail (Read)
 - Users can view individual stocks and see details about that stock.
 
-## 4. WatchList (Create, Read, Destroy)
+## 4. WatchList (Create, Read, Update, Destroy)
 - Users can view their watchlist.
 - Users can add stocks to their watchlist.
 - Users can delete stocks from their watchlist.
